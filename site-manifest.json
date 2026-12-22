@@ -1,0 +1,698 @@
+[
+ {
+  "url": "https://vedaverse.cc.cd/",
+  "status": 200,
+  "path": "index.html",
+  "bytes": 11459,
+  "sha256": "13ad9ff3be7eaad0e751206d8b63851735a0ec30a6f761b06d7cf42fe0dd4df3",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/assets/og-card.png",
+  "status": 200,
+  "path": "assets/og-card.png",
+  "bytes": 244051,
+  "sha256": "da73fe20e6378ba3d85b343313ac04867d3c6b1daf0b51db2239f3412f4f5d1d",
+  "content_type": "image/png",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/assets/logo-mark-192.png",
+  "status": 200,
+  "path": "assets/logo-mark-192.png",
+  "bytes": 7846,
+  "sha256": "d70640ac618813b4c7420fa0e781e70f1fd4684608c064dd8f6b9b0c9f791e57",
+  "content_type": "image/png",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/manifest.webmanifest",
+  "status": 200,
+  "path": "manifest.webmanifest",
+  "bytes": 266,
+  "sha256": "b6e78dbbe31592c2a34b09364aad3b17db1b851d71b09222363d8903c7059c50",
+  "content_type": "application/manifest+json",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/assets/live-20261211aa.css",
+  "status": 200,
+  "path": "assets/live-20261211aa.css",
+  "bytes": 78773,
+  "sha256": "507ea0c4fd279608bb5786e8a019b1065ada1af05334904f47ac1153e569f9f2",
+  "content_type": "text/css",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/assets/logo-mark.svg",
+  "status": 200,
+  "path": "assets/logo-mark.svg",
+  "bytes": 506,
+  "sha256": "144237bf918fbc8b26cf4a51b9576386d853fa1666a36e3b5d06180a2905c5ba",
+  "content_type": "image/svg+xml",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/lists",
+  "status": 200,
+  "path": "lists/index.html",
+  "bytes": 6850,
+  "sha256": "26d1a169ccece855ab7c32726920e0c17b556908a754c4890cf37f4b7e271104",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/submit",
+  "status": 200,
+  "path": "submit/index.html",
+  "bytes": 5541,
+  "sha256": "a1ec78d36af21f5eb7a3650f9e223dc8f175e1cd7af747b86d0a38554c1c3ebf",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/about",
+  "status": 200,
+  "path": "about/index.html",
+  "bytes": 5594,
+  "sha256": "2ff9bb8d36cafd9b839b238ee341f1fe3705d8a54c736e6c975fa1b4f9f3e651",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/random",
+  "status": 200,
+  "path": "random/index.html",
+  "bytes": 5030,
+  "sha256": "238d7f05e4f4291679d98720b93648ce44610111df4c8297eea99b5093e4a6b2",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/nearby",
+  "status": 200,
+  "path": "nearby/index.html",
+  "bytes": 6895,
+  "sha256": "875ec154d2e62ef5a8d27e51a19c9a85db8b8adf6f732f3e0590b36114b04132",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/join",
+  "status": 200,
+  "path": "join/index.html",
+  "bytes": 4917,
+  "sha256": "cfc8de84b81a57712c36f1c9552ba99e76e6dfac73d746ba36f0f569527dcbe5",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/settings",
+  "status": 200,
+  "path": "settings/index.html",
+  "bytes": 4785,
+  "sha256": "2e0d277e87934d090076cf60e9d67877734db58a342e08ec08219336ff701b88",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/contact",
+  "status": 200,
+  "path": "contact/index.html",
+  "bytes": 5832,
+  "sha256": "591bc73cb9268ef341573220f082180620985bea1d82842de0f886a13798ed2c",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/cinema-industry",
+  "status": 200,
+  "path": "cinema-industry/index.html",
+  "bytes": 13656,
+  "sha256": "8c39922d08bd9df3657dddf615e11eb2393a5ee43d059bdf14861be2ef0f1176",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/publishing-industry",
+  "status": 200,
+  "path": "publishing-industry/index.html",
+  "bytes": 13652,
+  "sha256": "914f9435836f5ee2586b0516289970f2eb61a2396e21b8b9876d5a552dcd505e",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/waste-management",
+  "status": 200,
+  "path": "waste-management/index.html",
+  "bytes": 14120,
+  "sha256": "56bfb54a9bc16c5ac5b99cf801c12552f8d91f1dcc6e6d58d1abb626114f54f9",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/arabian-sea",
+  "status": 200,
+  "path": "arabian-sea/index.html",
+  "bytes": 13095,
+  "sha256": "a97e28c455272e901bf7395fe659a5f0826537aa7c9d9817946df35439cf2305",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/social-insurance-services-egypt",
+  "status": 200,
+  "path": "social-insurance-services-egypt/index.html",
+  "bytes": 18265,
+  "sha256": "dfb27d84e9710669e57de2e326ee5dd0880e6a0645cc9ecbcfe9eb32caed042c",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/riyadh-city",
+  "status": 200,
+  "path": "riyadh-city/index.html",
+  "bytes": 12718,
+  "sha256": "582c3f219b9287f06e0b2d1c415b24ff70c3b0bbf688c1f2d8fc1282d81006b4",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/shubrakshit-city",
+  "status": 200,
+  "path": "shubrakshit-city/index.html",
+  "bytes": 13454,
+  "sha256": "46d1ab7292a754a513ec80fd70f06bc67d2f7c9c5ea086a28e0e50cfe743e52a",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/ambulance-service-egypt",
+  "status": 200,
+  "path": "ambulance-service-egypt/index.html",
+  "bytes": 18313,
+  "sha256": "2dde3db483ef62dd869a3efa624ead72a167a691abfd9210182d1bea5c973f88",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/berket-el-sabaa-city",
+  "status": 200,
+  "path": "berket-el-sabaa-city/index.html",
+  "bytes": 12664,
+  "sha256": "0d2714106c73f1e1af1cf88ee053be69497f954ff070647d1f22241919377126",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/sers-el-layyan-city",
+  "status": 200,
+  "path": "sers-el-layyan-city/index.html",
+  "bytes": 13164,
+  "sha256": "2070725706322ce43fc6765743fbc34f5cd8997415db9db95b23465a58213f89",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/cruise-industry",
+  "status": 200,
+  "path": "cruise-industry/index.html",
+  "bytes": 13941,
+  "sha256": "3bbc180a3ee734854872c06241f9f04e66796af5e14d21e8cc8437644a8a018a",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/streaming-video",
+  "status": 200,
+  "path": "streaming-video/index.html",
+  "bytes": 13962,
+  "sha256": "218449a561bcf3b05bae588c8a3d006ba67714110d3df81899f91b050834c46e",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/real-estate-registration-digitization-egypt",
+  "status": 200,
+  "path": "real-estate-registration-digitization-egypt/index.html",
+  "bytes": 18900,
+  "sha256": "0346326318803bbcdcf566b4fdaf94c7a4a934536edbc4170171d9169accab0f",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/theme-parks",
+  "status": 200,
+  "path": "theme-parks/index.html",
+  "bytes": 14654,
+  "sha256": "271ce91cc9bc325c740366257fad5c38e522f9d2d7e1cb55200990427cdfa5eb",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/sahara",
+  "status": 200,
+  "path": "sahara/index.html",
+  "bytes": 13177,
+  "sha256": "26e2792a8c884fe18009180bf8101f86091b05951e4f29f6ab4d22f8bdb64d27",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/el-shohada-city",
+  "status": 200,
+  "path": "el-shohada-city/index.html",
+  "bytes": 13223,
+  "sha256": "685bd459bf2f8e6149a2d4e38366402a072968e8e77420bae24176b3e62ae215",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/el-bagour-city",
+  "status": 200,
+  "path": "el-bagour-city/index.html",
+  "bytes": 12768,
+  "sha256": "ca4ad206ce5e12f681667aa4f8d0816f1d4618c5be194d9dcf859b57a0c8cecd",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/technological-service-centers-egypt",
+  "status": 200,
+  "path": "technological-service-centers-egypt/index.html",
+  "bytes": 18804,
+  "sha256": "6eaa5f5405174ff462376c723f0fbe59da27f3f32d7551edd13463ce8c214c9f",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/abu-el-matamir-city",
+  "status": 200,
+  "path": "abu-el-matamir-city/index.html",
+  "bytes": 13164,
+  "sha256": "7eaa63ba346c489d79f967945772f89d1f5aceb2cf0619f76f70a263287ab964",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/tala-city",
+  "status": 200,
+  "path": "tala-city/index.html",
+  "bytes": 12924,
+  "sha256": "0acb71a431e5c19e1302a17f741e1e78a44fdc82e8d261a85e22dde6a4c8aa29",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/tourism-sector",
+  "status": 200,
+  "path": "tourism-sector/index.html",
+  "bytes": 13283,
+  "sha256": "b413f4fccc52c1e5b2c285585dcf5191ca486e88ec681f65776a29e76c14c863",
+  "content_type": "text/html",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/electricity-grid",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/medical-waste-management-egypt",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/fintech-sector",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%B3%D9%8A%D9%86%D9%85%D8%A7%20%D9%88%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%B9%D9%84%D9%88%D9%85",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%A3%D8%AF%D8%A8",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%AA%D9%82%D9%86%D9%8A%D8%A9",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%B7%D8%A8",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%B4%D8%B1%D9%83%D8%A7%D8%AA",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%85%D8%AC%D8%AA%D9%85%D8%B9",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%8A%D9%88%D9%85%D9%8A%D8%A9",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%81%D9%86%D9%88%D9%86",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%85%D9%86%D8%B8%D9%85%D8%A7%D8%AA",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%AD%D8%B1%D9%81",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%81%D9%86%D9%88%D9%86%20%D8%AA%D8%B4%D9%83%D9%8A%D9%84%D9%8A%D8%A9",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%B9%D9%85%D8%A7%D8%B1%D8%A9",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%AA%D9%85%D8%AB%D9%8A%D9%84",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%AD%D8%B1%D9%81%D8%A9",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D8%A5%D8%B9%D9%84%D8%A7%D9%85",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%85%D8%B9%D8%A7%D9%84%D9%85",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%85%D8%A8%D8%A7%D9%86%D9%8A%20%D9%88%D8%A2%D8%AB%D8%A7%D8%B1",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%85%D9%82%D8%A7%D8%A8%D8%B1",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%85%D8%B3%D8%B1%D8%AD",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search?q=%D9%85%D9%88%D8%A7%D9%82%D8%B9%20%D8%A3%D8%AB%D8%B1%D9%8A%D8%A9",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/__index",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/search",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/team",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/privacy",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/remove",
+  "status": "skipped",
+  "reason": "page-limit",
+  "path": null,
+  "bytes": 0,
+  "sha256": null,
+  "content_type": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/assets/fonts/amiri-arabic-400.woff2",
+  "status": 200,
+  "path": "assets/fonts/amiri-arabic-400.woff2",
+  "bytes": 108560,
+  "sha256": "9abf8a10b4a2f27b698740522c9beec9ded7728aeef0738ac0d6e175bf6249d7",
+  "content_type": "font/woff2",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/assets/fonts/amiri-latin-400.woff2",
+  "status": 200,
+  "path": "assets/fonts/amiri-latin-400.woff2",
+  "bytes": 19544,
+  "sha256": "d600850a2b0f3d862559d0bb040bca877e0f75cf9ee71a893bbd5089a224e3cd",
+  "content_type": "font/woff2",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/assets/fonts/amiri-arabic-700.woff2",
+  "status": 200,
+  "path": "assets/fonts/amiri-arabic-700.woff2",
+  "bytes": 99968,
+  "sha256": "c775d9f8c3a7cf0d0c2bb5246dd699e8c09bf6f8758e1be0b98939331b18bcce",
+  "content_type": "font/woff2",
+  "cache": null,
+  "duplicate_of": null
+ },
+ {
+  "url": "https://vedaverse.cc.cd/assets/fonts/amiri-latin-700.woff2",
+  "status": 200,
+  "path": "assets/fonts/amiri-latin-700.woff2",
+  "bytes": 20300,
+  "sha256": "f53eb332acb23ec7e09e2487909c56cf841d649c970084d6a74d82aa9534f737",
+  "content_type": "font/woff2",
+  "cache": null,
+  "duplicate_of": null
+ }
+]
